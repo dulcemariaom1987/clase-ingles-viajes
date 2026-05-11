@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Class — Viajes y Cultura ✈️</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#04040f;--bg2:#080818;--card:#0c0c22;--card2:#11112c;--cyan:#00e5ff;--pink:#ff1493;--green:#00ff88;--purple:#bb00ff;--yellow:#ffee00;--orange:#ff6b00;--text:#dde0ff;--dim:#6a6a9a;--gcyan:0 0 18px rgba(0,229,255,.45);--gpink:0 0 18px rgba(255,20,147,.45);--ggreen:0 0 18px rgba(0,255,136,.45);--gpurple:0 0 18px rgba(187,0,255,.45);--gyellow:0 0 18px rgba(255,238,0,.45)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Rajdhani',sans-serif;font-size:17px;line-height:1.7;overflow-x:hidden}
+
+/* ---- HEADER ---- */
+.hdr{background:linear-gradient(160deg,#04040f 0%,#0d0322 55%,#04040f 100%);border-bottom:1px solid rgba(0,229,255,.25);padding:3.5rem 2rem 2.5rem;text-align:center;position:relative;overflow:hidden}
+.hdr::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 15% 50%,rgba(0,229,255,.07) 0%,transparent 55%),radial-gradient(ellipse at 85% 50%,rgba(187,0,255,.07) 0%,transparent 55%);pointer-events:none}
+.hdr-badge{display:inline-block;background:rgba(0,229,255,.1);border:1px solid var(--cyan);color:var(--cyan);padding:.3rem 1.1rem;border-radius:20px;font-size:.78rem;font-family:'Orbitron',monospace;letter-spacing:2px;margin-bottom:1.2rem}
+.hdr-title{font-family:'Orbitron',monospace;font-size:clamp(2rem,5vw,3.2rem);font-weight:900;color:var(--cyan);text-shadow:var(--gcyan);letter-spacing:3px;margin-bottom:.5rem}
+.hdr-sub{font-size:1.1rem;color:var(--dim);margin-bottom:1.8rem}
+.hdr-pills{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap}
+.pill{display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:.35rem 1.1rem;border-radius:50px;font-size:.9rem}
+
+/* ---- NAV ---- */
+.nav{position:sticky;top:0;z-index:100;background:rgba(4,4,15,.97);backdrop-filter:blur(10px);border-bottom:1px solid rgba(0,229,255,.13);overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav-in{display:flex;min-width:max-content;max-width:1100px;margin:0 auto}
+.nav-a{display:flex;align-items:center;gap:.4rem;padding:.9rem 1.3rem;color:var(--dim);text-decoration:none;font-family:'Orbitron',monospace;font-size:.7rem;letter-spacing:1px;border-bottom:2px solid transparent;transition:all .3s;white-space:nowrap;cursor:pointer}
+.nav-a:hover,.nav-a.on{color:var(--cyan);border-bottom-color:var(--cyan);background:rgba(0,229,255,.04)}
+
+/* ---- MAIN ---- */
+.main{max-width:1060px;margin:0 auto;padding:2.5rem 1.5rem 5rem}
+
+/* ---- SECTIONS ---- */
+.sec{margin-bottom:4rem;scroll-margin-top:75px}
+.sec-hdr{display:flex;align-items:center;gap:1rem;margin-bottom:2rem;padding-bottom:1rem;border-bottom:1px solid rgba(255,255,255,.08)}
+.sec-ico{font-size:2rem}
+.sec-meta{flex:1}
+.sec-num{font-family:'Orbitron',monospace;font-size:.68rem;color:var(--dim);letter-spacing:2px;margin-bottom:.2rem}
+.sec-ttl{font-family:'Orbitron',monospace;font-size:clamp(1.2rem,3vw,1.7rem);font-weight:700}
+.sec-time{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:.3rem .9rem;border-radius:20px;font-size:.85rem;color:var(--dim)}
+.s1 .sec-ttl{color:var(--cyan)}
+.s2 .sec-ttl{color:var(--green)}
+.s3 .sec-ttl{color:var(--purple)}
+.s4 .sec-ttl{color:var(--orange)}
+.s5 .sec-ttl{color:var(--pink)}
+.s6 .sec-ttl{color:var(--yellow)}
+.s7 .sec-ttl{color:var(--cyan)}
+
+/* ---- CARDS ---- */
+.card{background:var(--card);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:1.5rem;margin-bottom:1.5rem}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-bottom:1.5rem}
+.info-box{background:rgba(0,229,255,.04);border:1px solid rgba(0,229,255,.18);border-left:3px solid var(--cyan);border-radius:8px;padding:1rem 1.2rem;margin-bottom:1.5rem;font-size:.93rem;color:var(--dim)}
+.info-box strong{color:var(--cyan)}
+.tip-box{background:rgba(255,238,0,.04);border:1px solid rgba(255,238,0,.18);border-left:3px solid var(--yellow);border-radius:8px;padding:1rem 1.2rem;margin-bottom:1.5rem;font-size:.93rem;color:var(--dim)}
+.tip-box strong{color:var(--yellow)}
+.divider{height:1px;background:linear-gradient(90deg,transparent,rgba(0,229,255,.25),transparent);margin:3rem 0}
+
+/* ---- BADGES ---- */
+.badge{display:inline-flex;align-items:center;gap:.4rem;padding:.28rem .8rem;border-radius:20px;font-size:.78rem;font-weight:700;margin-bottom:1rem;letter-spacing:.5px}
+.badge-yellow{background:rgba(255,238,0,.12);border:1px solid var(--yellow);color:var(--yellow)}
+.badge-green{background:rgba(0,255,136,.1);border:1px solid var(--green);color:var(--green)}
+.badge-cyan{background:rgba(0,229,255,.1);border:1px solid var(--cyan);color:var(--cyan)}
+
+/* ---- AUDIO BTN ---- */
+.ab{background:none;border:1px solid rgba(255,255,255,.18);border-radius:8px;color:var(--text);width:34px;height:34px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:.95rem;transition:all .2s;flex-shrink:0}
+.ab:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:var(--gcyan);transform:scale(1.08)}
+.ab.sp{border-color:var(--cyan);color:var(--cyan);animation:blink 1s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
+
+/* ---- TABS ---- */
+.tabs{display:flex;gap:.5rem;margin-bottom:1.5rem;flex-wrap:wrap}
+.tb{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:.45rem 1.1rem;cursor:pointer;font-family:'Orbitron',monospace;font-size:.7rem;letter-spacing:1px;color:var(--dim);transition:all .2s}
+.tb:hover,.tb.on{border-color:var(--green);color:var(--green);background:rgba(0,255,136,.07)}
+.tc{display:none}
+.tc.on{display:block}
+
+/* ---- VOCAB GRID ---- */
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.75rem;margin-bottom:1.5rem}
+.vc{background:var(--card2);border:1px solid rgba(0,255,136,.13);border-radius:11px;padding:.75rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:.5rem;transition:all .3s}
+.vc:hover{border-color:var(--green);box-shadow:var(--ggreen);transform:translateY(-2px)}
+.vc-en{font-size:1.02rem;font-weight:700;color:#fff;display:block}
+.vc-es{font-size:.83rem;color:var(--dim);display:block}
+
+/* ---- PHRASE CARDS ---- */
+.pc{background:var(--card2);border:1px solid rgba(187,0,255,.18);border-radius:11px;padding:.9rem 1.1rem;margin-bottom:.65rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;transition:all .3s}
+.pc:hover{border-color:var(--purple);box-shadow:var(--gpurple)}
+.pc-en{font-size:1.02rem;font-weight:600;color:var(--purple);display:block;margin-bottom:.2rem}
+.pc-es{font-size:.88rem;color:var(--dim)}
+
+/* ---- DIALOGUE ---- */
+.dial{background:var(--card2);border-radius:14px;overflow:hidden;margin-bottom:1rem}
+.dl{display:flex;align-items:flex-start;gap:1rem;padding:.95rem 1.3rem;border-bottom:1px solid rgba(255,255,255,.05);transition:background .2s}
+.dl:last-child{border-bottom:none}
+.dl:hover{background:rgba(255,255,255,.025)}
+.sp-lbl{font-family:'Orbitron',monospace;font-size:.67rem;font-weight:700;letter-spacing:1px;min-width:80px;margin-top:.3rem;padding:.2rem .5rem;border-radius:5px;text-align:center;flex-shrink:0}
+.sp-ag{color:var(--purple);background:rgba(187,0,255,.1);border:1px solid rgba(187,0,255,.3)}
+.sp-tu{color:var(--cyan);background:rgba(0,229,255,.1);border:1px solid rgba(0,229,255,.3)}
+.sp-re{color:var(--orange);background:rgba(255,107,0,.1);border:1px solid rgba(255,107,0,.3)}
+.dl-cnt{flex:1}
+.dl-en{font-size:1.02rem;font-weight:600;color:#fff;display:block;margin-bottom:.2rem}
+.dl-es{font-size:.85rem;color:var(--dim)}
+.play-all{display:flex;align-items:center;gap:.6rem;background:rgba(187,0,255,.1);border:1px solid var(--purple);color:var(--purple);padding:.7rem 1.4rem;border-radius:50px;cursor:pointer;font-family:'Orbitron',monospace;font-size:.75rem;letter-spacing:1px;transition:all .3s;margin-bottom:1.2rem;width:fit-content}
+.play-all:hover{background:rgba(187,0,255,.2);box-shadow:var(--gpurple);transform:translateY(-2px)}
+
+/* ---- READING ---- */
+.rtxt{background:var(--card2);border:1px solid rgba(255,107,0,.18);border-radius:14px;padding:1.8rem;margin-bottom:1.5rem;line-height:1.95;font-size:1.02rem}
+.rtxt p{margin-bottom:1.1rem}
+.rtxt p:last-child{margin-bottom:0}
+.hlen{color:var(--orange)}
+
+/* ---- QUESTIONS ---- */
+.qcard{background:var(--card2);border:1px solid rgba(255,255,255,.08);border-radius:11px;padding:1.1rem;margin-bottom:.9rem}
+.qtext{font-weight:600;margin-bottom:.75rem;color:#fff}
+.qnum{color:var(--orange);font-family:'Orbitron',monospace;font-size:.82rem;margin-right:.5rem}
+.qopts{display:flex;flex-direction:column;gap:.45rem}
+.qopt{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-radius:7px;padding:.55rem 1rem;text-align:left;cursor:pointer;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.95rem;transition:all .2s}
+.qopt:hover:not(:disabled){border-color:var(--orange);background:rgba(255,107,0,.05)}
+.qopt.ok{border-color:var(--green)!important;background:rgba(0,255,136,.1)!important;color:var(--green)!important}
+.qopt.no{border-color:var(--pink)!important;background:rgba(255,20,147,.1)!important;color:var(--pink)!important}
+
+/* ---- FILL IN BLANKS ---- */
+.wbank{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;padding:1rem;background:var(--card2);border-radius:11px;border:1px solid rgba(255,255,255,.07)}
+.wlbl{font-size:.83rem;color:var(--dim);margin-bottom:.5rem;width:100%}
+.wchip{background:rgba(255,20,147,.1);border:1px solid rgba(255,20,147,.3);color:var(--pink);padding:.28rem .8rem;border-radius:20px;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;user-select:none}
+.wchip:hover{background:rgba(255,20,147,.2)}
+.wchip.used{opacity:.3;pointer-events:none;text-decoration:line-through}
+.wchip.hw{border-color:rgba(0,229,255,.4);background:rgba(0,229,255,.1);color:var(--cyan)}
+.fsent{background:var(--card2);border:1px solid rgba(255,20,147,.13);border-radius:11px;padding:1rem 1.3rem;margin-bottom:.75rem;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:1rem}
+.fsent .fn{font-family:'Orbitron',monospace;font-size:.82rem;color:var(--pink);min-width:1.4rem}
+.fi{background:rgba(255,255,255,.05);border:1px solid rgba(255,20,147,.38);border-radius:7px;padding:.28rem .7rem;color:#fff;font-family:'Rajdhani',sans-serif;font-size:.97rem;min-width:120px;outline:none;transition:border-color .2s}
+.fi:focus{border-color:var(--pink);box-shadow:0 0 9px rgba(255,20,147,.28)}
+.fi.ok{border-color:var(--green)!important;background:rgba(0,255,136,.06)!important;color:var(--green)!important}
+.fi.no{border-color:var(--pink)!important;background:rgba(255,20,147,.06)!important;color:var(--pink)!important}
+.fsent.hw{border-color:rgba(0,229,255,.13)}
+.fsent.hw .fn{color:var(--cyan)}
+.fi.hw{border-color:rgba(0,229,255,.38)}
+.fi.hw:focus{border-color:var(--cyan);box-shadow:0 0 9px rgba(0,229,255,.28)}
+.chkbtn{background:linear-gradient(135deg,rgba(255,20,147,.18),rgba(187,0,255,.18));border:1px solid var(--pink);color:var(--pink);padding:.65rem 1.8rem;border-radius:50px;cursor:pointer;font-family:'Orbitron',monospace;font-size:.8rem;letter-spacing:1px;transition:all .3s;margin-top:.5rem}
+.chkbtn:hover{box-shadow:0 0 18px rgba(255,20,147,.38);transform:translateY(-2px)}
+.chkbtn.cy{border-color:var(--cyan);color:var(--cyan);background:linear-gradient(135deg,rgba(0,229,255,.1),rgba(0,229,255,.05))}
+.chkbtn.cy:hover{box-shadow:var(--gcyan)}
+.chkbtn.dim{border-color:var(--dim);color:var(--dim);background:none}
+.rmsg{display:inline-block;margin-left:.9rem;font-weight:700;font-size:.97rem}
+
+/* ---- QUIZ ---- */
+.qzcard{background:var(--card2);border:1px solid rgba(255,238,0,.13);border-radius:11px;padding:1.1rem;margin-bottom:.9rem}
+.qzq{font-weight:600;font-size:1rem;color:#fff;margin-bottom:.8rem}
+.en-w{color:var(--yellow);font-style:italic}
+.qzopts{display:flex;gap:.5rem;flex-wrap:wrap}
+.qzo{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:7px;padding:.48rem 1rem;cursor:pointer;font-family:'Rajdhani',sans-serif;font-size:.93rem;color:var(--text);transition:all .2s}
+.qzo:hover:not(:disabled){border-color:var(--yellow);color:var(--yellow)}
+.qzo.ok{border-color:var(--green)!important;color:var(--green)!important;background:rgba(0,255,136,.1)!important}
+.qzo.no{border-color:var(--pink)!important;color:var(--pink)!important;background:rgba(255,20,147,.1)!important}
+.score-box{background:rgba(255,238,0,.05);border:1px solid rgba(255,238,0,.28);border-radius:14px;padding:1.5rem;text-align:center;margin-top:1.5rem;display:none}
+.score-box.on{display:block}
+.score-n{font-family:'Orbitron',monospace;font-size:3rem;font-weight:900;color:var(--yellow);text-shadow:var(--gyellow)}
+
+/* ---- HOMEWORK ---- */
+.hwcard{background:var(--card2);border:1px solid rgba(0,229,255,.18);border-radius:15px;padding:1.4rem;margin-bottom:1.5rem}
+.hwttl{font-family:'Orbitron',monospace;font-size:.88rem;color:var(--cyan);letter-spacing:1px;margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem}
+.txa{background:rgba(255,255,255,.04);border:1px solid rgba(0,229,255,.28);border-radius:9px;padding:.9rem;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.97rem;width:100%;min-height:110px;outline:none;resize:vertical;transition:border-color .2s}
+.txa:focus{border-color:var(--cyan);box-shadow:0 0 9px rgba(0,229,255,.2)}
+.hint-box{background:rgba(0,229,255,.04);border:1px dashed rgba(0,229,255,.2);border-radius:9px;padding:.9rem;margin-bottom:1rem;font-size:.88rem;color:var(--dim)}
+.hint-row{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem}
+.hint-row em{color:var(--cyan)}
+
+/* ---- GLOSARY ---- */
+.glosbox{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:.7rem}
+.glos-item{background:var(--bg2);border-radius:8px;padding:.55rem .8rem;font-size:.88rem}
+.glos-item .ge{color:var(--orange);font-weight:700}
+.glos-item .gs{color:var(--dim)}
+
+/* ---- MISC ---- */
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:rgba(0,229,255,.28);border-radius:3px}
+::-webkit-scrollbar-thumb:hover{background:rgba(0,229,255,.5)}
+@media(max-width:600px){.hdr{padding:2rem 1rem 1.5rem}.main{padding:1.5rem 1rem 3rem}.vgrid{grid-template-columns:1fr 1fr}.sec-hdr{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="hdr">
+  <div class="hdr-badge">✈️ ENGLISH CLASS — SESIÓN 01</div>
+  <h1 class="hdr-title">TRAVELS &amp; CULTURE</h1>
+  <p class="hdr-sub">Viajes y Cultura — Todo el vocabulario para moverte por el mundo</p>
+  <div class="hdr-pills">
+    <div class="pill">⏱ 60 minutos</div>
+    <div class="pill">👨‍👦 Padre &amp; Hijo</div>
+    <div class="pill">🌍 Básico — Intermedio</div>
+    <div class="pill">🔊 Audio en todo</div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-in">
+    <a class="nav-a on" href="#bienvenida">👋 Bienvenida</a>
+    <a class="nav-a" href="#vocabulario">📚 Vocabulario</a>
+    <a class="nav-a" href="#listening">🎧 Listening</a>
+    <a class="nav-a" href="#reading">📖 Reading</a>
+    <a class="nav-a" href="#writing">✏️ Writing</a>
+    <a class="nav-a" href="#repaso">🔄 Repaso</a>
+    <a class="nav-a" href="#tarea">🏠 Tarea</a>
+  </div>
+</nav>
+
+<main class="main">
+
+<!-- ===== SECCIÓN 1: BIENVENIDA ===== -->
+<section class="sec s1" id="bienvenida">
+  <div class="sec-hdr">
+    <div class="sec-ico">👋</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 01</div>
+      <h2 class="sec-ttl">BIENVENIDA</h2>
+    </div>
+    <div class="sec-time">⏱ 5 min</div>
+  </div>
+
+  <div class="card">
+    <h3 style="color:var(--cyan);font-family:'Orbitron',monospace;font-size:1rem;margin-bottom:1rem;">🎯 ¿Qué aprenderemos hoy?</h3>
+    <p style="margin-bottom:1.2rem;">Hoy aprenderemos todo el vocabulario necesario para <strong style="color:var(--cyan)">viajar por el mundo</strong> y comunicarse con personas de otras culturas. No se necesita ser experto en inglés para eso — ¡con las palabras correctas, todo es posible!</p>
+    <div class="grid2">
+      <div style="background:var(--card2);border-radius:12px;padding:1.2rem;border:1px solid rgba(255,238,0,.2)">
+        <div class="badge badge-yellow">🟡 PARA PAPÁ — Nivel Básico</div>
+        <p style="font-size:.93rem;color:var(--dim)">Aprenderás las <strong style="color:var(--text)">palabras y frases esenciales</strong> para desenvolverte en cualquier país. ¡Es más simple de lo que parece!</p>
+      </div>
+      <div style="background:var(--card2);border-radius:12px;padding:1.2rem;border:1px solid rgba(0,229,255,.2)">
+        <div class="badge badge-cyan">🔵 PARA EL HIJO — Nivel Avanzado</div>
+        <p style="font-size:.93rem;color:var(--dim)">Ampliarás tu vocabulario, practicarás <strong style="color:var(--text)">conversaciones más fluidas</strong> y tendrás desafíos especiales en cada sección.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="info-box"><strong>💡 Importante:</strong> Cada botón <strong>🔊</strong> reproduce el audio en inglés. ¡Haz click todas las veces que quieras y repite en voz alta!</div>
+  <div class="tip-box"><strong>⭐ Consejo del profe:</strong> No se preocupen por pronunciar perfecto. En los viajes, la gente valora mucho el intento. Un "excuse me" con una sonrisa hace milagros.</div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===== SECCIÓN 2: VOCABULARIO ===== -->
+<section class="sec s2" id="vocabulario">
+  <div class="sec-hdr">
+    <div class="sec-ico">📚</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 02</div>
+      <h2 class="sec-ttl">VOCABULARIO ESENCIAL</h2>
+    </div>
+    <div class="sec-time">⏱ 15 min</div>
+  </div>
+
+  <div class="info-box"><strong>📌 Cómo practicar:</strong> Haz click en 🔊 para escuchar cada palabra. Repítela en voz alta. Luego pídele al otro que te ponga a prueba — ¡uno dice la palabra en inglés y el otro dice qué significa!</div>
+
+  <div class="tabs">
+    <button class="tb on" onclick="showTab('aeropuerto',this)">✈️ Aeropuerto</button>
+    <button class="tb" onclick="showTab('hotel',this)">🏨 Hotel</button>
+    <button class="tb" onclick="showTab('ciudad',this)">🗺️ Ciudad</button>
+    <button class="tb" onclick="showTab('restaurante',this)">🍽️ Restaurante</button>
+    <button class="tb" onclick="showTab('frases',this)">💬 Frases Clave</button>
+  </div>
+
+  <!-- AEROPUERTO -->
+  <div class="tc on" id="tc-aeropuerto">
+    <div class="badge badge-green">🟢 Todos los niveles</div>
+    <div class="vgrid">
+      <div class="vc"><div><span class="vc-en">Passport</span><span class="vc-es">pasaporte</span></div><button class="ab" onclick="say('passport')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Boarding pass</span><span class="vc-es">tarjeta de embarque</span></div><button class="ab" onclick="say('boarding pass')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Luggage / Suitcase</span><span class="vc-es">equipaje / maleta</span></div><button class="ab" onclick="say('luggage, suitcase')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Gate</span><span class="vc-es">puerta de embarque</span></div><button class="ab" onclick="say('gate')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Flight</span><span class="vc-es">vuelo</span></div><button class="ab" onclick="say('flight')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Customs</span><span class="vc-es">aduana</span></div><button class="ab" onclick="say('customs')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Arrival</span><span class="vc-es">llegada</span></div><button class="ab" onclick="say('arrival')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Departure</span><span class="vc-es">salida</span></div><button class="ab" onclick="say('departure')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Delay</span><span class="vc-es">retraso / demora</span></div><button class="ab" onclick="say('delay')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Terminal</span><span class="vc-es">terminal</span></div><button class="ab" onclick="say('terminal')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Seat</span><span class="vc-es">asiento</span></div><button class="ab" onclick="say('seat')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Window / Aisle seat</span><span class="vc-es">asiento ventana / pasillo</span></div><button class="ab" onclick="say('window seat, aisle seat')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- HOTEL -->
+  <div class="tc" id="tc-hotel">
+    <div class="badge badge-green">🟢 Todos los niveles</div>
+    <div class="vgrid">
+      <div class="vc"><div><span class="vc-en">Reservation</span><span class="vc-es">reserva</span></div><button class="ab" onclick="say('reservation')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Check-in</span><span class="vc-es">registro de entrada</span></div><button class="ab" onclick="say('check in')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Check-out</span><span class="vc-es">registro de salida</span></div><button class="ab" onclick="say('check out')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Room</span><span class="vc-es">habitación</span></div><button class="ab" onclick="say('room')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Key card</span><span class="vc-es">tarjeta llave</span></div><button class="ab" onclick="say('key card')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Reception</span><span class="vc-es">recepción</span></div><button class="ab" onclick="say('reception')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Floor</span><span class="vc-es">piso</span></div><button class="ab" onclick="say('floor')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Elevator / Lift</span><span class="vc-es">ascensor / elevador</span></div><button class="ab" onclick="say('elevator')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Breakfast included</span><span class="vc-es">desayuno incluido</span></div><button class="ab" onclick="say('breakfast included')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Single / Double room</span><span class="vc-es">habitación simple / doble</span></div><button class="ab" onclick="say('single room, double room')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- CIUDAD -->
+  <div class="tc" id="tc-ciudad">
+    <div class="badge badge-green">🟢 Todos los niveles</div>
+    <div class="vgrid">
+      <div class="vc"><div><span class="vc-en">Map</span><span class="vc-es">mapa</span></div><button class="ab" onclick="say('map')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Street</span><span class="vc-es">calle</span></div><button class="ab" onclick="say('street')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Turn left / right</span><span class="vc-es">girar izq. / der.</span></div><button class="ab" onclick="say('turn left, turn right')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Straight ahead</span><span class="vc-es">todo recto / derecho</span></div><button class="ab" onclick="say('straight ahead')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Bus stop</span><span class="vc-es">parada de autobús</span></div><button class="ab" onclick="say('bus stop')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Subway / Metro</span><span class="vc-es">metro / subterráneo</span></div><button class="ab" onclick="say('subway, metro')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Museum</span><span class="vc-es">museo</span></div><button class="ab" onclick="say('museum')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Beach</span><span class="vc-es">playa</span></div><button class="ab" onclick="say('beach')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Near / Far</span><span class="vc-es">cerca / lejos</span></div><button class="ab" onclick="say('near, far')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Ticket</span><span class="vc-es">boleto / entrada</span></div><button class="ab" onclick="say('ticket')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- RESTAURANTE -->
+  <div class="tc" id="tc-restaurante">
+    <div class="badge badge-green">🟢 Todos los niveles</div>
+    <div class="vgrid">
+      <div class="vc"><div><span class="vc-en">Menu</span><span class="vc-es">carta / menú</span></div><button class="ab" onclick="say('menu')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Order</span><span class="vc-es">pedir / ordenar</span></div><button class="ab" onclick="say('order')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Bill / Check</span><span class="vc-es">cuenta</span></div><button class="ab" onclick="say('bill, check')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Waiter / Waitress</span><span class="vc-es">mesero / mesera</span></div><button class="ab" onclick="say('waiter, waitress')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Tip</span><span class="vc-es">propina</span></div><button class="ab" onclick="say('tip')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Delicious</span><span class="vc-es">delicioso</span></div><button class="ab" onclick="say('delicious')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Vegetarian</span><span class="vc-es">vegetariano</span></div><button class="ab" onclick="say('vegetarian')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Allergy</span><span class="vc-es">alergia</span></div><button class="ab" onclick="say('allergy')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Water</span><span class="vc-es">agua</span></div><button class="ab" onclick="say('water')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Table for two</span><span class="vc-es">mesa para dos</span></div><button class="ab" onclick="say('table for two')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- FRASES CLAVE -->
+  <div class="tc" id="tc-frases">
+    <div class="badge badge-yellow">🟡 Especialmente para Papá — ¡con estas frases te mueves en cualquier país!</div>
+    <div class="pc"><div><span class="pc-en">"Excuse me, where is...?"</span><span class="pc-es">Disculpe, ¿dónde está...?</span></div><button class="ab" onclick="say('Excuse me, where is the bathroom?')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"How much does it cost?"</span><span class="pc-es">¿Cuánto cuesta?</span></div><button class="ab" onclick="say('How much does it cost?')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"Can you speak slower, please?"</span><span class="pc-es">¿Puede hablar más despacio, por favor?</span></div><button class="ab" onclick="say('Can you speak slower, please?')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"I don't understand."</span><span class="pc-es">No entiendo.</span></div><button class="ab" onclick="say('I do not understand.')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"Do you speak Spanish?"</span><span class="pc-es">¿Habla español?</span></div><button class="ab" onclick="say('Do you speak Spanish?')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"Can I have the bill, please?"</span><span class="pc-es">¿Me puede traer la cuenta, por favor?</span></div><button class="ab" onclick="say('Can I have the bill, please?')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"Where is the bathroom?"</span><span class="pc-es">¿Dónde está el baño?</span></div><button class="ab" onclick="say('Where is the bathroom?')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"I need help."</span><span class="pc-es">Necesito ayuda.</span></div><button class="ab" onclick="say('I need help.')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"Can you take a photo of us?"</span><span class="pc-es">¿Puede tomarnos una foto?</span></div><button class="ab" onclick="say('Can you take a photo of us?')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"I'm lost."</span><span class="pc-es">Estoy perdido/a.</span></div><button class="ab" onclick="say('I am lost.')">🔊</button></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===== SECCIÓN 3: LISTENING ===== -->
+<section class="sec s3" id="listening">
+  <div class="sec-hdr">
+    <div class="sec-ico">🎧</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 03</div>
+      <h2 class="sec-ttl">LISTENING</h2>
+    </div>
+    <div class="sec-time">⏱ 10 min</div>
+  </div>
+
+  <div class="info-box"><strong>📌 Instrucciones:</strong> Escucha el diálogo completo con el botón "▶ Escuchar todo", o haz click en 🔊 de cada línea por separado. La traducción en español está ahí para ayudarlos a entender.</div>
+
+  <!-- DIÁLOGO 1 -->
+  <div class="card" style="border-color:rgba(187,0,255,.2)">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem;flex-wrap:wrap;gap:.8rem">
+      <div>
+        <h3 style="font-family:'Orbitron',monospace;font-size:.95rem;color:var(--purple);margin-bottom:.3rem">✈️ DIÁLOGO 1: En el aeropuerto</h3>
+        <p style="color:var(--dim);font-size:.88rem">Situación: Un turista hace el check-in en el aeropuerto</p>
+      </div>
+      <button class="play-all" onclick="playSeq(d1)">▶ Escuchar todo</button>
+    </div>
+    <div class="dial">
+      <div class="dl"><span class="sp-lbl sp-ag">AGENTE</span><div class="dl-cnt"><span class="dl-en">"Good morning! Can I see your passport, please?"</span><span class="dl-es">Buenos días. ¿Me puede mostrar su pasaporte, por favor?</span></div><button class="ab" onclick="say('Good morning! Can I see your passport, please?')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-tu">TURISTA</span><div class="dl-cnt"><span class="dl-en">"Sure, here you go."</span><span class="dl-es">Claro, aquí tiene.</span></div><button class="ab" onclick="say('Sure, here you go.')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-ag">AGENTE</span><div class="dl-cnt"><span class="dl-en">"Thank you. How many bags are you checking in?"</span><span class="dl-es">Gracias. ¿Cuántas maletas va a facturar?</span></div><button class="ab" onclick="say('Thank you. How many bags are you checking in?')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-tu">TURISTA</span><div class="dl-cnt"><span class="dl-en">"Just one suitcase."</span><span class="dl-es">Solo una maleta.</span></div><button class="ab" onclick="say('Just one suitcase.')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-ag">AGENTE</span><div class="dl-cnt"><span class="dl-en">"Great. Your flight is at 3 PM. Your gate is B12."</span><span class="dl-es">Perfecto. Su vuelo es a las 3 PM. Su puerta de embarque es la B12.</span></div><button class="ab" onclick="say('Great. Your flight is at 3 PM. Your gate is B12.')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-tu">TURISTA</span><div class="dl-cnt"><span class="dl-en">"Is the flight on time?"</span><span class="dl-es">¿El vuelo está a tiempo?</span></div><button class="ab" onclick="say('Is the flight on time?')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-ag">AGENTE</span><div class="dl-cnt"><span class="dl-en">"Yes, it is! Have a great trip!"</span><span class="dl-es">¡Sí! ¡Que tenga un excelente viaje!</span></div><button class="ab" onclick="say('Yes, it is! Have a great trip!')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-tu">TURISTA</span><div class="dl-cnt"><span class="dl-en">"Thank you so much!"</span><span class="dl-es">¡Muchas gracias!</span></div><button class="ab" onclick="say('Thank you so much!')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- PREGUNTAS LISTENING -->
+  <div class="card" style="border-color:rgba(187,0,255,.13)">
+    <div class="badge badge-green">🟢 Todos los niveles — Preguntas de comprensión</div>
+    <p style="color:var(--dim);margin-bottom:1.2rem;font-size:.93rem">Basándose en el diálogo, hagan click en la respuesta correcta:</p>
+    <div class="qcard" id="lq1">
+      <div class="qtext"><span class="qnum">Q1.</span>¿Qué le pidió el agente primero al turista?</div>
+      <div class="qopts">
+        <button class="qopt" onclick="ansQ('lq1',this,false)">🎫 La tarjeta de embarque</button>
+        <button class="qopt" onclick="ansQ('lq1',this,true)">📘 El pasaporte</button>
+        <button class="qopt" onclick="ansQ('lq1',this,false)">🧳 Las maletas</button>
+      </div>
+    </div>
+    <div class="qcard" id="lq2">
+      <div class="qtext"><span class="qnum">Q2.</span>¿A qué hora es el vuelo del turista?</div>
+      <div class="qopts">
+        <button class="qopt" onclick="ansQ('lq2',this,false)">🕐 1 PM</button>
+        <button class="qopt" onclick="ansQ('lq2',this,true)">🕒 3 PM</button>
+        <button class="qopt" onclick="ansQ('lq2',this,false)">🕔 4 PM</button>
+      </div>
+    </div>
+    <div class="qcard" id="lq3">
+      <div class="qtext"><span class="qnum">Q3.</span>¿Cuántas maletas facturó el turista?</div>
+      <div class="qopts">
+        <button class="qopt" onclick="ansQ('lq3',this,true)">1️⃣ Una maleta</button>
+        <button class="qopt" onclick="ansQ('lq3',this,false)">2️⃣ Dos maletas</button>
+        <button class="qopt" onclick="ansQ('lq3',this,false)">❌ Ninguna</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip-box"><strong>🎯 Actividad en pareja:</strong> ¡Turno de actuar! Papá hace de Turista, el Hijo hace de Agente. Usen el diálogo de guía. Luego cambien roles. ¡Esta es la mejor forma de practicar!</div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===== SECCIÓN 4: READING ===== -->
+<section class="sec s4" id="reading">
+  <div class="sec-hdr">
+    <div class="sec-ico">📖</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 04</div>
+      <h2 class="sec-ttl">READING</h2>
+    </div>
+    <div class="sec-time">⏱ 10 min</div>
+  </div>
+
+  <div class="info-box"><strong>📌 Instrucciones:</strong> Lean el texto en voz alta turnándose. Haz click en 🔊 al inicio de cada párrafo para escuchar cómo suena en inglés. Luego respondan las preguntas.</div>
+  <div class="badge badge-green">🟢 Todos los niveles</div>
+
+  <div class="rtxt">
+    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem">
+      <h3 style="font-family:'Orbitron',monospace;font-size:1.05rem;color:var(--orange)">My First Trip Abroad</h3>
+      <button class="ab" style="border-color:rgba(255,107,0,.4)" onclick="say('My First Trip Abroad', .85)">🔊</button>
+    </div>
+    <p>
+      <button class="ab" style="float:left;margin-right:.8rem;border-color:rgba(255,107,0,.3)" onclick="say('Last summer, I traveled to London with my family. We arrived at Heathrow Airport in the morning. After we got our bags, we took a taxi to our hotel.',.82)">🔊</button>
+      Last summer, I traveled to <span class="hlen">London</span> with my family. We arrived at Heathrow Airport in the morning. After we got our bags, we took a taxi to our hotel.
+    </p>
+    <p>
+      <button class="ab" style="float:left;margin-right:.8rem;border-color:rgba(255,107,0,.3)" onclick="say('The hotel was in the city center. The receptionist was very friendly. She gave us a map and some tips about the best places to visit.',.82)">🔊</button>
+      The hotel was in the <span class="hlen">city center</span>. The receptionist was very friendly. She gave us a map and some tips about the best places to visit.
+    </p>
+    <p>
+      <button class="ab" style="float:left;margin-right:.8rem;border-color:rgba(255,107,0,.3)" onclick="say('The next day, we visited Big Ben, the Tower of London, and Hyde Park. We ate fish and chips for lunch, it was delicious! In the evening, we took a boat tour on the River Thames.',.82)">🔊</button>
+      The next day, we visited Big Ben, the Tower of London, and Hyde Park. We ate <span class="hlen">fish and chips</span> for lunch — it was <span class="hlen">delicious</span>! In the evening, we took a boat tour on the River Thames.
+    </p>
+    <p>
+      <button class="ab" style="float:left;margin-right:.8rem;border-color:rgba(255,107,0,.3)" onclick="say('London is a multicultural city. We heard many languages and tried food from different countries. It was an amazing experience!',.82)">🔊</button>
+      London is a <span class="hlen">multicultural</span> city. We heard many languages and tried food from different countries. It was an <span class="hlen">amazing experience</span>!
+    </p>
+  </div>
+
+  <!-- GLOSARIO RÁPIDO -->
+  <div class="card" style="border-color:rgba(255,107,0,.13)">
+    <div class="badge badge-yellow">🟡 Para Papá — Glosario rápido</div>
+    <div class="glosbox">
+      <div class="glos-item"><span class="ge">traveled</span> <span class="gs">→ viajé</span><br><button class="ab" style="margin-top:.4rem;width:100%;justify-content:center" onclick="say('traveled')">🔊</button></div>
+      <div class="glos-item"><span class="ge">arrived</span> <span class="gs">→ llegamos</span><br><button class="ab" style="margin-top:.4rem;width:100%;justify-content:center" onclick="say('arrived')">🔊</button></div>
+      <div class="glos-item"><span class="ge">friendly</span> <span class="gs">→ amable</span><br><button class="ab" style="margin-top:.4rem;width:100%;justify-content:center" onclick="say('friendly')">🔊</button></div>
+      <div class="glos-item"><span class="ge">multicultural</span> <span class="gs">→ multicultural</span><br><button class="ab" style="margin-top:.4rem;width:100%;justify-content:center" onclick="say('multicultural')">🔊</button></div>
+      <div class="glos-item"><span class="ge">amazing</span> <span class="gs">→ increíble</span><br><button class="ab" style="margin-top:.4rem;width:100%;justify-content:center" onclick="say('amazing')">🔊</button></div>
+      <div class="glos-item"><span class="ge">experience</span> <span class="gs">→ experiencia</span><br><button class="ab" style="margin-top:.4rem;width:100%;justify-content:center" onclick="say('experience')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- PREGUNTAS READING -->
+  <div class="card" style="margin-top:.5rem;border-color:rgba(255,107,0,.13)">
+    <div class="badge badge-green">🟢 Todos los niveles — Comprensión de lectura</div>
+    <p style="color:var(--dim);margin-bottom:1.2rem;font-size:.93rem">Basándose en el texto, selecciona la respuesta correcta:</p>
+    <div class="qcard" id="rq1">
+      <div class="qtext"><span class="qnum" style="color:var(--orange)">Q1.</span>¿A qué ciudad viajó la familia?</div>
+      <div class="qopts">
+        <button class="qopt" onclick="ansQ('rq1',this,false)">🗼 París</button>
+        <button class="qopt" onclick="ansQ('rq1',this,true)">🎡 Londres</button>
+        <button class="qopt" onclick="ansQ('rq1',this,false)">🗽 Nueva York</button>
+      </div>
+    </div>
+    <div class="qcard" id="rq2">
+      <div class="qtext"><span class="qnum" style="color:var(--orange)">Q2.</span>¿Cómo fueron del aeropuerto al hotel?</div>
+      <div class="qopts">
+        <button class="qopt" onclick="ansQ('rq2',this,false)">🚌 En autobús</button>
+        <button class="qopt" onclick="ansQ('rq2',this,false)">🚇 En metro</button>
+        <button class="qopt" onclick="ansQ('rq2',this,true)">🚕 En taxi</button>
+      </div>
+    </div>
+    <div class="qcard" id="rq3">
+      <div class="qtext"><span class="qnum" style="color:var(--orange)">Q3.</span>¿Qué comieron de almuerzo?</div>
+      <div class="qopts">
+        <button class="qopt" onclick="ansQ('rq3',this,true)">🐟 Fish and chips</button>
+        <button class="qopt" onclick="ansQ('rq3',this,false)">🍕 Pizza</button>
+        <button class="qopt" onclick="ansQ('rq3',this,false)">🍔 Hamburguesa</button>
+      </div>
+    </div>
+    <div class="qcard" id="rq4">
+      <div class="qtext"><span class="qnum" style="color:var(--orange)">Q4.</span>¿Qué hicieron por la tarde?</div>
+      <div class="qopts">
+        <button class="qopt" onclick="ansQ('rq4',this,false)">🎭 Fueron al teatro</button>
+        <button class="qopt" onclick="ansQ('rq4',this,true)">⛵ Tour en barco por el río Támesis</button>
+        <button class="qopt" onclick="ansQ('rq4',this,false)">🛍️ Fueron de compras</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="border-color:rgba(0,229,255,.18)">
+    <div class="badge badge-cyan">🔵 Desafío para el Hijo</div>
+    <p style="color:var(--dim);font-size:.93rem">Cuéntale a tu papá en español todo lo que pasó en el texto, como si fueras el narrador. Luego, piensen juntos: <strong style="color:#fff">¿A qué país les gustaría viajar?</strong> Digan el nombre en inglés y busquen en el vocabulario cómo lo describirían.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===== SECCIÓN 5: WRITING ===== -->
+<section class="sec s5" id="writing">
+  <div class="sec-hdr">
+    <div class="sec-ico">✏️</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 05</div>
+      <h2 class="sec-ttl">WRITING</h2>
+    </div>
+    <div class="sec-time">⏱ 10 min</div>
+  </div>
+
+  <div class="info-box"><strong>📌 Instrucciones:</strong> Completen los espacios con la palabra correcta del banco. Pueden usar el 🔊 de cada oración para escucharla completa una vez que la terminen. Luego hagan click en "Verificar".</div>
+  <div class="badge badge-green">🟢 Todos los niveles</div>
+
+  <div class="wbank" id="wb1">
+    <div class="wlbl">📦 Banco de palabras — haz click en una para usarla:</div>
+    <span class="wchip" onclick="useChip(this,'passport','wb1','w')">passport</span>
+    <span class="wchip" onclick="useChip(this,'flight','wb1','w')">flight</span>
+    <span class="wchip" onclick="useChip(this,'gate','wb1','w')">gate</span>
+    <span class="wchip" onclick="useChip(this,'reservation','wb1','w')">reservation</span>
+    <span class="wchip" onclick="useChip(this,'check-in','wb1','w')">check-in</span>
+    <span class="wchip" onclick="useChip(this,'luggage','wb1','w')">luggage</span>
+  </div>
+
+  <div class="fsent"><span class="fn">1.</span><span>You need your</span><input class="fi" id="w1" data-ans="passport" placeholder="..."><span>to travel internationally.</span><button class="ab" onclick="say('You need your passport to travel internationally.')">🔊</button></div>
+  <div class="fsent"><span class="fn">2.</span><span>My</span><input class="fi" id="w2" data-ans="flight" placeholder="..."><span>is at 6:30 PM.</span><button class="ab" onclick="say('My flight is at six thirty PM.')">🔊</button></div>
+  <div class="fsent"><span class="fn">3.</span><span>Please go to</span><input class="fi" id="w3" data-ans="gate" placeholder="..."><span>A5 to board the plane.</span><button class="ab" onclick="say('Please go to gate A5 to board the plane.')">🔊</button></div>
+  <div class="fsent"><span class="fn">4.</span><span>I have a</span><input class="fi" id="w4" data-ans="reservation" placeholder="..."><span>at the Grand Hotel.</span><button class="ab" onclick="say('I have a reservation at the Grand Hotel.')">🔊</button></div>
+  <div class="fsent"><span class="fn">5.</span><span>Let's go to the</span><input class="fi" id="w5" data-ans="check-in" placeholder="..."><span>counter first.</span><button class="ab" onclick="say('Let us go to the check-in counter first.')">🔊</button></div>
+  <div class="fsent"><span class="fn">6.</span><span>My</span><input class="fi" id="w6" data-ans="luggage" placeholder="..."><span>is very heavy!</span><button class="ab" onclick="say('My luggage is very heavy!')">🔊</button></div>
+
+  <div style="display:flex;align-items:center;gap:1rem;margin-top:.8rem;flex-wrap:wrap">
+    <button class="chkbtn" onclick="checkFill(['w1','w2','w3','w4','w5','w6'],'r1')">✔ Verificar respuestas</button>
+    <button class="chkbtn dim" onclick="resetFill(['w1','w2','w3','w4','w5','w6'],'wb1','r1')">↺ Reiniciar</button>
+    <span class="rmsg" id="r1"></span>
+  </div>
+
+  <div class="card" style="margin-top:2rem;border-color:rgba(0,229,255,.18)">
+    <div class="badge badge-cyan">🔵 Desafío para el Hijo</div>
+    <p style="color:var(--dim);margin-bottom:1rem;font-size:.93rem">Escribe 3 oraciones en inglés sobre un viaje imaginario. Usa al menos 5 palabras del vocabulario de hoy. ¡Luego léelas en voz alta para tu papá!</p>
+    <textarea class="txa" placeholder="Escribe aquí tus oraciones en inglés...&#10;Ejemplo: Last year, I visited Japan. My hotel was in the city center..."></textarea>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===== SECCIÓN 6: REPASO ===== -->
+<section class="sec s6" id="repaso">
+  <div class="sec-hdr">
+    <div class="sec-ico">🔄</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 06</div>
+      <h2 class="sec-ttl">REPASO RÁPIDO</h2>
+    </div>
+    <div class="sec-time">⏱ 5 min</div>
+  </div>
+
+  <div class="info-box"><strong>🎯 Mini Quiz:</strong> ¡Momento de la verdad! Cada uno responde de forma independiente. ¿Cuánto recuerdan de la clase de hoy?</div>
+
+  <div class="qzcard" id="qq1">
+    <div class="qzq">¿Qué significa <span class="en-w">"boarding pass"</span>?<button class="ab" style="display:inline-flex;margin-left:.7rem;width:auto;padding:.2rem .5rem;height:auto;font-size:.82rem" onclick="say('boarding pass')">🔊</button></div>
+    <div class="qzopts">
+      <button class="qzo" onclick="ansQZ('qq1',this,false)">Pasaporte</button>
+      <button class="qzo" onclick="ansQZ('qq1',this,true)">Tarjeta de embarque</button>
+      <button class="qzo" onclick="ansQZ('qq1',this,false)">Maleta</button>
+      <button class="qzo" onclick="ansQZ('qq1',this,false)">Aduana</button>
+    </div>
+  </div>
+
+  <div class="qzcard" id="qq2">
+    <div class="qzq">¿Cómo se dice "cuenta" en un restaurante?</div>
+    <div class="qzopts">
+      <button class="qzo" onclick="ansQZ('qq2',this,false)">Menu</button>
+      <button class="qzo" onclick="ansQZ('qq2',this,false)">Order</button>
+      <button class="qzo" onclick="ansQZ('qq2',this,true)">Bill / Check</button>
+      <button class="qzo" onclick="ansQZ('qq2',this,false)">Tip</button>
+    </div>
+  </div>
+
+  <div class="qzcard" id="qq3">
+    <div class="qzq">¿Qué significa <span class="en-w">"I'm lost"</span>?<button class="ab" style="display:inline-flex;margin-left:.7rem;width:auto;padding:.2rem .5rem;height:auto;font-size:.82rem" onclick="say('I am lost.')">🔊</button></div>
+    <div class="qzopts">
+      <button class="qzo" onclick="ansQZ('qq3',this,false)">Tengo hambre</button>
+      <button class="qzo" onclick="ansQZ('qq3',this,true)">Estoy perdido/a</button>
+      <button class="qzo" onclick="ansQZ('qq3',this,false)">Necesito ayuda</button>
+      <button class="qzo" onclick="ansQZ('qq3',this,false)">No entiendo</button>
+    </div>
+  </div>
+
+  <div class="qzcard" id="qq4">
+    <div class="qzq">¿Qué dices si quieres que alguien hable más lento?</div>
+    <div class="qzopts">
+      <button class="qzo" onclick="ansQZ('qq4',this,false)">"I don't understand"</button>
+      <button class="qzo" onclick="ansQZ('qq4',this,false)">"Excuse me, where is...?"</button>
+      <button class="qzo" onclick="ansQZ('qq4',this,true)">"Can you speak slower, please?"</button>
+      <button class="qzo" onclick="ansQZ('qq4',this,false)">"I need help"</button>
+    </div>
+  </div>
+
+  <div class="qzcard" id="qq5">
+    <div class="qzq">¿Qué significa <span class="en-w">"check-out"</span> en un hotel?<button class="ab" style="display:inline-flex;margin-left:.7rem;width:auto;padding:.2rem .5rem;height:auto;font-size:.82rem" onclick="say('check out')">🔊</button></div>
+    <div class="qzopts">
+      <button class="qzo" onclick="ansQZ('qq5',this,false)">Registro de entrada</button>
+      <button class="qzo" onclick="ansQZ('qq5',this,true)">Registro de salida</button>
+      <button class="qzo" onclick="ansQZ('qq5',this,false)">Reserva</button>
+      <button class="qzo" onclick="ansQZ('qq5',this,false)">Habitación</button>
+    </div>
+  </div>
+
+  <button class="chkbtn" style="border-color:var(--yellow);color:var(--yellow);background:rgba(255,238,0,.06);margin-top:.5rem" onclick="showScore()">🏆 Ver mi puntaje</button>
+
+  <div class="score-box" id="sbox">
+    <div style="font-family:'Orbitron',monospace;font-size:.78rem;color:var(--dim);letter-spacing:1px;margin-bottom:.5rem">RESULTADO FINAL</div>
+    <div class="score-n" id="snum">0/5</div>
+    <div style="margin-top:.8rem;font-size:1rem;color:var(--dim)" id="smsg"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ===== SECCIÓN 7: TAREA ===== -->
+<section class="sec s7" id="tarea">
+  <div class="sec-hdr">
+    <div class="sec-ico">🏠</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 07</div>
+      <h2 class="sec-ttl">TAREA — PARA CASA</h2>
+    </div>
+    <div class="sec-time">📋 Para esta semana</div>
+  </div>
+
+  <div class="info-box"><strong>📌 Para hacer en casa:</strong> Tienen todo lo que necesitan aquí — sin buscar nada externo. Tienen audio en todos los ejercicios. ¡Intenten hacerlo juntos igual que en clase!</div>
+
+  <!-- TAREA 1: VOCAB RECALL -->
+  <div class="hwcard">
+    <div class="hwttl">📚 TAREA 1 — Recuerda el vocabulario</div>
+    <div class="badge badge-green">🟢 Todos los niveles</div>
+    <p style="color:var(--dim);margin-bottom:1.2rem;font-size:.93rem">Escucha cada palabra con 🔊, luego escribe su significado en español sin mirar la clase. ¡De memoria!</p>
+    <div class="vgrid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))">
+      <div class="vc" style="flex-direction:column;align-items:flex-start;gap:.5rem;border-color:rgba(0,229,255,.2)">
+        <div style="display:flex;align-items:center;justify-content:space-between;width:100%"><span class="vc-en">Straight ahead</span><button class="ab" onclick="say('straight ahead')">🔊</button></div>
+        <input style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:.3rem .6rem;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.9rem;width:100%;outline:none" placeholder="Significado en español...">
+      </div>
+      <div class="vc" style="flex-direction:column;align-items:flex-start;gap:.5rem;border-color:rgba(0,229,255,.2)">
+        <div style="display:flex;align-items:center;justify-content:space-between;width:100%"><span class="vc-en">Waiter</span><button class="ab" onclick="say('waiter')">🔊</button></div>
+        <input style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:.3rem .6rem;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.9rem;width:100%;outline:none" placeholder="Significado en español...">
+      </div>
+      <div class="vc" style="flex-direction:column;align-items:flex-start;gap:.5rem;border-color:rgba(0,229,255,.2)">
+        <div style="display:flex;align-items:center;justify-content:space-between;width:100%"><span class="vc-en">Departure</span><button class="ab" onclick="say('departure')">🔊</button></div>
+        <input style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:.3rem .6rem;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.9rem;width:100%;outline:none" placeholder="Significado en español...">
+      </div>
+      <div class="vc" style="flex-direction:column;align-items:flex-start;gap:.5rem;border-color:rgba(0,229,255,.2)">
+        <div style="display:flex;align-items:center;justify-content:space-between;width:100%"><span class="vc-en">Museum</span><button class="ab" onclick="say('museum')">🔊</button></div>
+        <input style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:.3rem .6rem;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.9rem;width:100%;outline:none" placeholder="Significado en español...">
+      </div>
+      <div class="vc" style="flex-direction:column;align-items:flex-start;gap:.5rem;border-color:rgba(0,229,255,.2)">
+        <div style="display:flex;align-items:center;justify-content:space-between;width:100%"><span class="vc-en">Allergy</span><button class="ab" onclick="say('allergy')">🔊</button></div>
+        <input style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:.3rem .6rem;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.9rem;width:100%;outline:none" placeholder="Significado en español...">
+      </div>
+      <div class="vc" style="flex-direction:column;align-items:flex-start;gap:.5rem;border-color:rgba(0,229,255,.2)">
+        <div style="display:flex;align-items:center;justify-content:space-between;width:100%"><span class="vc-en">Key card</span><button class="ab" onclick="say('key card')">🔊</button></div>
+        <input style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:.3rem .6rem;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.9rem;width:100%;outline:none" placeholder="Significado en español...">
+      </div>
+    </div>
+    <p style="color:var(--dim);font-size:.83rem;margin-top:1rem">✅ Respuestas: straight ahead = todo recto | waiter = mesero | departure = salida | museum = museo | allergy = alergia | key card = tarjeta llave</p>
+  </div>
+
+  <!-- TAREA 2: LISTENING HOTEL -->
+  <div class="hwcard">
+    <div class="hwttl">🎧 TAREA 2 — Listening: En el hotel</div>
+    <div class="badge badge-green">🟢 Todos los niveles</div>
+    <p style="color:var(--dim);margin-bottom:1.2rem;font-size:.93rem">Escucha este nuevo diálogo. Luego practíquenlo en voz alta, turnándose los roles.</p>
+    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.2rem;flex-wrap:wrap">
+      <p style="color:var(--dim);font-size:.88rem">Situación: Un turista llega al hotel y hace el check-in</p>
+      <button class="play-all" onclick="playSeq(d2)">▶ Escuchar todo</button>
+    </div>
+    <div class="dial">
+      <div class="dl"><span class="sp-lbl sp-tu">TURISTA</span><div class="dl-cnt"><span class="dl-en">"Hello, I have a reservation. My name is Garcia."</span><span class="dl-es">Hola, tengo una reserva. Mi nombre es García.</span></div><button class="ab" onclick="say('Hello, I have a reservation. My name is Garcia.')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-re">RECEP.</span><div class="dl-cnt"><span class="dl-en">"Welcome! Yes, I can see your booking. It's a double room for three nights."</span><span class="dl-es">¡Bienvenido! Sí, veo su reserva. Es una habitación doble por tres noches.</span></div><button class="ab" onclick="say('Welcome! Yes, I can see your booking. It is a double room for three nights.')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-tu">TURISTA</span><div class="dl-cnt"><span class="dl-en">"That's right. Is breakfast included?"</span><span class="dl-es">Correcto. ¿El desayuno está incluido?</span></div><button class="ab" onclick="say('That is right. Is breakfast included?')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-re">RECEP.</span><div class="dl-cnt"><span class="dl-en">"Yes! Breakfast is from 7 to 10 AM. Here is your key card. Room 408, fourth floor."</span><span class="dl-es">¡Sí! El desayuno es de 7 a 10 AM. Aquí está su tarjeta llave. Habitación 408, cuarto piso.</span></div><button class="ab" onclick="say('Yes! Breakfast is from seven to ten A M. Here is your key card. Room four oh eight, fourth floor.')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-tu">TURISTA</span><div class="dl-cnt"><span class="dl-en">"Thank you! Where is the elevator?"</span><span class="dl-es">¡Gracias! ¿Dónde está el ascensor?</span></div><button class="ab" onclick="say('Thank you! Where is the elevator?')">🔊</button></div>
+      <div class="dl"><span class="sp-lbl sp-re">RECEP.</span><div class="dl-cnt"><span class="dl-en">"It's right there, next to the stairs. Enjoy your stay!"</span><span class="dl-es">Está justo ahí, al lado de las escaleras. ¡Disfrute su estancia!</span></div><button class="ab" onclick="say('It is right there, next to the stairs. Enjoy your stay!')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- TAREA 3: FILL IN THE BLANK -->
+  <div class="hwcard">
+    <div class="hwttl">✏️ TAREA 3 — Completa las oraciones</div>
+    <div class="badge badge-green">🟢 Todos los niveles</div>
+    <p style="color:var(--dim);margin-bottom:1.2rem;font-size:.93rem">Igual que en clase, pero con vocabulario nuevo de ciudad y restaurante. ¡Escucha cada oración cuando la completes!</p>
+
+    <div class="wbank" id="wb2">
+      <div class="wlbl">📦 Banco de palabras:</div>
+      <span class="wchip hw" onclick="useChip(this,'menu','wb2','h')">menu</span>
+      <span class="wchip hw" onclick="useChip(this,'turn left','wb2','h')">turn left</span>
+      <span class="wchip hw" onclick="useChip(this,'bus stop','wb2','h')">bus stop</span>
+      <span class="wchip hw" onclick="useChip(this,'tip','wb2','h')">tip</span>
+      <span class="wchip hw" onclick="useChip(this,'ticket','wb2','h')">ticket</span>
+      <span class="wchip hw" onclick="useChip(this,'delay','wb2','h')">delay</span>
+    </div>
+
+    <div class="fsent hw"><span class="fn" style="color:var(--cyan)">1.</span><span>Excuse me, can I see the</span><input class="fi hw" id="h1" data-ans="menu" placeholder="..."><span>please?</span><button class="ab" onclick="say('Excuse me, can I see the menu please?')">🔊</button></div>
+    <div class="fsent hw"><span class="fn" style="color:var(--cyan)">2.</span><span>At the corner,</span><input class="fi hw" id="h2" data-ans="turn left" placeholder="..." style="min-width:100px"><span>and walk two blocks.</span><button class="ab" onclick="say('At the corner, turn left and walk two blocks.')">🔊</button></div>
+    <div class="fsent hw"><span class="fn" style="color:var(--cyan)">3.</span><span>The</span><input class="fi hw" id="h3" data-ans="bus stop" placeholder="..." style="min-width:100px"><span>is two blocks from here.</span><button class="ab" onclick="say('The bus stop is two blocks from here.')">🔊</button></div>
+    <div class="fsent hw"><span class="fn" style="color:var(--cyan)">4.</span><span>The food was great, so we left a big</span><input class="fi hw" id="h4" data-ans="tip" placeholder="..."><span>for the waiter.</span><button class="ab" onclick="say('The food was great, so we left a big tip for the waiter.')">🔊</button></div>
+    <div class="fsent hw"><span class="fn" style="color:var(--cyan)">5.</span><span>I bought a</span><input class="fi hw" id="h5" data-ans="ticket" placeholder="..."><span>to visit the museum.</span><button class="ab" onclick="say('I bought a ticket to visit the museum.')">🔊</button></div>
+    <div class="fsent hw"><span class="fn" style="color:var(--cyan)">6.</span><span>There was a two-hour</span><input class="fi hw" id="h6" data-ans="delay" placeholder="..."><span>at the airport.</span><button class="ab" onclick="say('There was a two hour delay at the airport.')">🔊</button></div>
+
+    <div style="display:flex;align-items:center;gap:1rem;margin-top:.8rem;flex-wrap:wrap">
+      <button class="chkbtn cy" onclick="checkFill(['h1','h2','h3','h4','h5','h6'],'r2')">✔ Verificar respuestas</button>
+      <button class="chkbtn dim" onclick="resetFill(['h1','h2','h3','h4','h5','h6'],'wb2','r2')">↺ Reiniciar</button>
+      <span class="rmsg" id="r2"></span>
+    </div>
+  </div>
+
+  <!-- TAREA 4: WRITING CREATIVO -->
+  <div class="hwcard">
+    <div class="hwttl">🌍 TAREA 4 — ¡Mi viaje soñado!</div>
+    <div class="badge badge-green">🟢 Todos los niveles</div>
+    <p style="color:var(--dim);margin-bottom:1rem;font-size:.93rem">Escriban <strong style="color:#fff">5 oraciones</strong> sobre el viaje que más les gustaría hacer. Usen la guía de abajo si necesitan ayuda. ¡Luego léanlas en voz alta!</p>
+
+    <div class="hint-box">
+      <p style="font-size:.88rem;font-weight:600;color:var(--cyan);margin-bottom:.6rem">📝 Guía para escribir — usen estas frases de inicio:</p>
+      <div class="hint-row"><button class="ab" onclick="say('I would like to travel to...')">🔊</button><span>I would like to travel to <em>[país o ciudad]</em>.</span></div>
+      <div class="hint-row"><button class="ab" onclick="say('I want to visit...')">🔊</button><span>I want to visit <em>[lugar famoso]</em>.</span></div>
+      <div class="hint-row"><button class="ab" onclick="say('I would like to eat...')">🔊</button><span>I would like to eat <em>[comida típica]</em>.</span></div>
+      <div class="hint-row"><button class="ab" onclick="say('I would stay at a hotel near the beach.')">🔊</button><span>I would stay at a hotel near <em>[the beach / the city center]</em>.</span></div>
+      <div class="hint-row"><button class="ab" onclick="say('It would be an amazing experience!')">🔊</button><span>It would be an <em>amazing experience!</em></span></div>
+    </div>
+
+    <textarea class="txa" placeholder="Escribe aquí tu viaje soñado en inglés..."></textarea>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer style="background:var(--card);border-top:1px solid rgba(255,255,255,.07);padding:2rem;text-align:center;color:var(--dim);font-size:.9rem">
+  <p style="font-family:'Orbitron',monospace;font-size:.8rem;color:var(--cyan);margin-bottom:.6rem">✈️ ENGLISH CLASS — VIAJES Y CULTURA · SESIÓN 01</p>
+  <p>¡Excelente trabajo hoy! Recuerden: el secreto del inglés es <strong style="color:var(--text)">practicar un poco todos los días</strong>. ¡Hasta la próxima clase!</p>
+</footer>
+
+<script>
+/* ---- SPEECH ---- */
+function say(txt,rate=.9){
+  window.speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(txt);
+  u.lang='en-US';u.rate=rate;u.pitch=1;
+  const vs=window.speechSynthesis.getVoices();
+  const v=vs.find(x=>x.lang.startsWith('en-')&&x.name.includes('Female'))
+          ||vs.find(x=>x.lang.startsWith('en-US'))
+          ||vs.find(x=>x.lang.startsWith('en-'))
+          ||vs[0];
+  if(v)u.voice=v;
+  window.speechSynthesis.speak(u);
+}
+if(speechSynthesis.onvoiceschanged!==undefined)speechSynthesis.onvoiceschanged=()=>{};
+
+/* ---- DIALOGUE SEQUENCES ---- */
+const d1=['Good morning! Can I see your passport, please?','Sure, here you go.','Thank you. How many bags are you checking in?','Just one suitcase.','Great. Your flight is at 3 PM. Your gate is B12.','Is the flight on time?','Yes, it is! Have a great trip!','Thank you so much!'];
+const d2=['Hello, I have a reservation. My name is Garcia.','Welcome! Yes, I can see your booking. It is a double room for three nights.','That is right. Is breakfast included?','Yes! Breakfast is from seven to ten AM. Here is your key card. Room four oh eight, fourth floor.','Thank you! Where is the elevator?','It is right there, next to the stairs. Enjoy your stay!'];
+
+function playSeq(lines){
+  window.speechSynthesis.cancel();
+  let i=0;
+  function next(){
+    if(i>=lines.length)return;
+    const u=new SpeechSynthesisUtterance(lines[i]);
+    u.lang='en-US';u.rate=.84;
+    const vs=window.speechSynthesis.getVoices();
+    const v=vs.find(x=>x.lang.startsWith('en-'))||vs[0];
+    if(v)u.voice=v;
+    u.onend=()=>{i++;setTimeout(next,550)};
+    window.speechSynthesis.speak(u);
+  }
+  next();
+}
+
+/* ---- TABS ---- */
+function showTab(id,btn){
+  document.querySelectorAll('.tc').forEach(el=>el.classList.remove('on'));
+  document.querySelectorAll('.tb').forEach(el=>el.classList.remove('on'));
+  document.getElementById('tc-'+id).classList.add('on');
+  btn.classList.add('on');
+}
+
+/* ---- QUESTIONS ---- */
+function ansQ(id,btn,ok){
+  const card=document.getElementById(id);
+  if(card.dataset.done)return;
+  card.dataset.done='1';
+  card.querySelectorAll('.qopt').forEach(b=>b.disabled=true);
+  btn.classList.add(ok?'ok':'no');
+}
+function ansQZ(id,btn,ok){
+  const card=document.getElementById(id);
+  if(card.dataset.done)return;
+  card.dataset.done='1';
+  card.querySelectorAll('.qzo').forEach(b=>b.disabled=true);
+  btn.classList.add(ok?'ok':'no');
+  if(ok)qScore++;
+}
+
+/* ---- QUIZ SCORE ---- */
+let qScore=0;
+function showScore(){
+  const box=document.getElementById('sbox');
+  const n=document.getElementById('snum');
+  const m=document.getElementById('smsg');
+  box.classList.add('on');
+  n.textContent=qScore+'/5';
+  if(qScore===5)m.textContent='🏆 ¡Perfecto! ¡Son unos cracks del vocabulario!';
+  else if(qScore>=3)m.textContent='🌟 ¡Muy bien! Están aprendiendo rápido.';
+  else m.textContent='💪 ¡Buen inicio! Repasa el vocabulario y vuelve a intentarlo.';
+}
+
+/* ---- WORD CHIPS ---- */
+function useChip(chip,word,bankId,prefix){
+  if(chip.classList.contains('used'))return;
+  const inputs=document.querySelectorAll('#'+bankId+' ~ .fsent .fi');
+  // also look further for .fsent.hw
+  const all=document.querySelectorAll('.fi[id^="'+prefix+'"]');
+  for(let inp of all){
+    if(!inp.value){
+      inp.value=word;
+      inp.classList.remove('ok','no');
+      chip.classList.add('used');
+      return;
+    }
+  }
+}
+
+/* ---- FILL IN THE BLANK ---- */
+function checkFill(ids,msgId){
+  let correct=0;
+  ids.forEach(id=>{
+    const inp=document.getElementById(id);
+    if(!inp)return;
+    const val=inp.value.trim().toLowerCase();
+    const ans=inp.dataset.ans.toLowerCase();
+    inp.classList.remove('ok','no');
+    if(val===ans){inp.classList.add('ok');correct++;}
+    else if(val){inp.classList.add('no');}
+  });
+  const msg=document.getElementById(msgId);
+  const total=ids.length;
+  if(correct===total){msg.style.color='var(--green)';msg.textContent='🎉 ¡Perfecto! '+correct+'/'+total;}
+  else{msg.style.color='var(--yellow)';msg.textContent='✨ '+correct+'/'+total+' correctas. ¡Sigue intentando!';}
+}
+
+function resetFill(ids,bankId,msgId){
+  ids.forEach(id=>{
+    const inp=document.getElementById(id);
+    if(inp){inp.value='';inp.classList.remove('ok','no');}
+  });
+  document.querySelectorAll('#'+bankId+' .wchip').forEach(c=>c.classList.remove('used'));
+  const msg=document.getElementById(msgId);
+  if(msg)msg.textContent='';
+}
+
+/* ---- ACTIVE NAV ---- */
+const navLinks=document.querySelectorAll('.nav-a');
+const sections=document.querySelectorAll('section[id]');
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      navLinks.forEach(a=>{
+        a.classList.remove('on');
+        if(a.getAttribute('href')==='#'+e.target.id)a.classList.add('on');
+      });
+    }
+  });
+},{threshold:.25});
+sections.forEach(s=>obs.observe(s));
+</script>
+</body>
+</html>
